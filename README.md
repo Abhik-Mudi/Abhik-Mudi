@@ -1,7 +1,6 @@
 <h1 align="center">Hi 👋, I'm Abhik Mudi</h1>
 <h3 align="center">A Fullstack developer from India</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://trophy.benkou.dev/?username=abhik-mudi" alt="abhik-mudi" /></a> </p>
 
 - 🔭 **I’m currently working on** building NutriScan (a multimodal AI PWA), scaling MERN stack architectures.
 
