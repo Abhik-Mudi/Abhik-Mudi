@@ -2,7 +2,7 @@
 <h3 align="center">A Fullstack developer from India</h3>
 
 
-- 🔭 **I’m currently working on** building NutriScan (a multimodal AI PWA), scaling MERN stack architectures.
+- 🔭 **I’m currently working on** building Omni Context Engine(a tool that will remember my coding session and give suggestion), scaling Full stack architectures.
 
 - 👯 **I’m looking to collaborate on** impactful open-source projects, high-stakes hackathons, and scalable web applications.
 
